@@ -1,0 +1,13 @@
+{
+  "name": "Tiny Lantern Shop",
+  "website": "https://tiny-lantern.example",
+  "phone": "+91 00000 12345",
+  "delivery_days": 4,
+  "return_days": 10,
+  "prices": {
+    "Notebook": 149,
+    "Ceramic mug": 299,
+    "Canvas backpack": 899,
+    "Desk lamp": 1299
+  }
+}
