@@ -66,6 +66,10 @@ The guard also blocks some harmless replies. "That's ₹448 for both" can be a c
 
 Let the model choose only a product and a type of answer, and have normal code write the sentence. The model could still pick the wrong product, but it couldn't make up a price or a promise.
 
+## What I learned
+What surprised me most was how even a slight change in prompt wording could potentially bypass security filters. Despite implementing security checks, 4 out of 18 prompt injection attempts were still successful. This highlighted the limitations of keyword-based filtering and the difficulty of anticipating every possible attack.
+This experience reinforced the importance of continuous testing and layered security measures. I also learned that analysing both successful and failed attempts is essential to understanding vulnerabilities and improving security over time.
+
 ## About
 
 I built this with Claude Code to learn about AI security. The shop, prices, phone number and addresses are made up.
